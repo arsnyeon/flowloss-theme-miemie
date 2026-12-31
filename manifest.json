@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "id": "cn.flowloss.miemie-2027",
+  "github": "arsnyeon/flowloss-theme-miemie",
+  "name": "咩咩迎春",
+  "version": "1.0.0",
+  "author": "FlowLoss",
+  "description": "丁未羊年，抱一只小羊回家过年。日间桃笺朱砂，夜间绛红鎏金，点一点让小羊跳起来。",
+  "palettes": {
+    "light": {
+      "background": "#FFF1DC",
+      "surface": "#FFFAF0",
+      "raised": "#FFFDF6",
+      "input": "#FBE4CE",
+      "text": "#491525",
+      "textSecondary": "#754038",
+      "textMuted": "#96604A",
+      "border": "#EAC1A3",
+      "accent": "#AF182A",
+      "onAccent": "#FFFFF4"
+    },
+    "dark": {
+      "background": "#240F1A",
+      "surface": "#381723",
+      "raised": "#46202B",
+      "input": "#512533",
+      "text": "#FFF2D9",
+      "textSecondary": "#F0C3A6",
+      "textMuted": "#D99789",
+      "border": "#82404A",
+      "accent": "#FFBD67",
+      "onAccent": "#421320"
+    }
+  },
+  "wallpapers": {
+    "light": {
+      "src": "assets/light.webp",
+      "veil": 0.35
+    },
+    "dark": {
+      "src": "assets/dark.webp",
+      "veil": 0.37
+    }
+  },
+  "skins": {
+    "light": {
+      "pages": {
+        "home": {
+          "src": "backgrounds/light.webp",
+          "veil": 0.35,
+          "blur": 0,
+          "position": "center",
+          "tint": "#FFF1DC"
+        },
+        "network": {
+          "src": "backgrounds/light-mirrored.webp",
+          "veil": 0.41,
+          "blur": 0,
+          "position": "top",
+          "tint": "#FFF1DC"
+        },
+        "tools": {
+          "src": "backgrounds/light.webp",
+          "veil": 0.45,
+          "blur": 0,
+          "position": "bottom",
+          "tint": "#FFF1DC"
+        },
+        "profile": {
+          "src": "backgrounds/light-mirrored.webp",
+          "veil": 0.37,
+          "blur": 0,
+          "position": "center",
+          "tint": "#FFF1DC"
+        },
+        "login": {
+          "src": "backgrounds/light-mirrored.webp",
+          "veil": 0.35,
+          "blur": 0,
+          "position": "right",
+          "tint": "#FFF1DC"
+        },
+        "detail": {
+          "src": "backgrounds/light.webp",
+          "veil": 0.52,
+          "blur": 0,
+          "position": "top",
+          "tint": "#FFF1DC"
+        }
+      },
+      "icons": {
+        "home": "icons/home.webp",
+        "home-active": "icons/home-active.webp",
+        "network": "icons/network.webp",
+        "network-active": "icons/network-active.webp",
+        "tools": "icons/tools.webp",
+        "tools-active": "icons/tools-active.webp",
+        "profile": "icons/profile.webp",
+        "profile-active": "icons/profile-active.webp"
+      },
+      "decorations": {
+        "header": "decorations/header.webp",
+        "panel": "decorations/panel.webp",
+        "button": "decorations/button.webp",
+        "dock": "decorations/dock.webp",
+        "card": "decorations/panel.webp"
+      },
+      "colors": {
+        "header": "#AD162A",
+        "headerText": "#FFF6DB",
+        "dock": "#FFF6DD",
+        "selected": "#B6172A",
+        "unselected": "#764039",
+        "download": "#007259",
+        "upload": "#B91A2F",
+        "latency": "#94500B",
+        "speed": "#97132A",
+        "unit": "#834334",
+        "gold": "#995309",
+        "silver": "#716272",
+        "bronze": "#9F492A",
+        "rankFooter": "#FDEAD3",
+        "switchOff": "#C08C75",
+        "switchThumb": "#FFFBF0",
+        "pressed": "#8A1026",
+        "panel": "#FFF8E9",
+        "modal": "#FFFAF2",
+        "button": "#B5192A",
+        "buttonText": "#FFFFF1",
+        "card": "#FFFAF0"
+      },
+      "metrics": {
+        "cardRadius": 8,
+        "buttonRadius": 16,
+        "inputRadius": 10,
+        "modalRadius": 20,
+        "headerBlur": 12,
+        "cardOpacity": 0.87,
+        "headerOpacity": 0.97,
+        "shadow": 0.07
+      },
+      "backgroundMotion": "drift",
+      "iconMotion": {
+        "home": "bounce",
+        "network": "pulse",
+        "tools": "tilt",
+        "profile": "bounce"
+      }
+    },
+    "dark": {
+      "pages": {
+        "home": {
+          "src": "backgrounds/dark.webp",
+          "veil": 0.37,
+          "blur": 0,
+          "position": "center",
+          "tint": "#240F1A"
+        },
+        "network": {
+          "src": "backgrounds/dark-mirrored.webp",
+          "veil": 0.43,
+          "blur": 0,
+          "position": "top",
+          "tint": "#240F1A"
+        },
+        "tools": {
+          "src": "backgrounds/dark.webp",
+          "veil": 0.47,
+          "blur": 0,
+          "position": "bottom",
+          "tint": "#240F1A"
+        },
+        "profile": {
+          "src": "backgrounds/dark-mirrored.webp",
+          "veil": 0.39,
+          "blur": 0,
+          "position": "center",
+          "tint": "#240F1A"
+        },
+        "login": {
+          "src": "backgrounds/dark-mirrored.webp",
+          "veil": 0.37,
+          "blur": 0,
+          "position": "right",
+          "tint": "#240F1A"
+        },
+        "detail": {
+          "src": "backgrounds/dark.webp",
+          "veil": 0.54,
+          "blur": 0,
+          "position": "top",
+          "tint": "#240F1A"
+        }
+      },
+      "icons": {
+        "home": "icons/home.webp",
+        "home-active": "icons/home-active.webp",
+        "network": "icons/network.webp",
+        "network-active": "icons/network-active.webp",
+        "tools": "icons/tools.webp",
+        "tools-active": "icons/tools-active.webp",
+        "profile": "icons/profile.webp",
+        "profile-active": "icons/profile-active.webp"
+      },
+      "decorations": {
+        "header": "decorations/header.webp",
+        "panel": "decorations/panel.webp",
+        "button": "decorations/button.webp",
+        "dock": "decorations/dock.webp",
+        "card": "decorations/panel.webp"
+      },
+      "colors": {
+        "header": "#591427",
+        "headerText": "#FFE7B7",
+        "dock": "#441928",
+        "selected": "#FFBA5E",
+        "unselected": "#F3C5A1",
+        "download": "#76E1BF",
+        "upload": "#FF9282",
+        "latency": "#FFD073",
+        "speed": "#FFE2A2",
+        "unit": "#DAA992",
+        "gold": "#FFD466",
+        "silver": "#D0CFDE",
+        "bronze": "#F1A489",
+        "rankFooter": "#4D2330",
+        "switchOff": "#915767",
+        "switchThumb": "#FFF1D8",
+        "pressed": "#EE9658",
+        "panel": "#391523",
+        "modal": "#421B29",
+        "button": "#FFC573",
+        "buttonText": "#421020",
+        "card": "#391924"
+      },
+      "metrics": {
+        "cardRadius": 8,
+        "buttonRadius": 16,
+        "inputRadius": 10,
+        "modalRadius": 20,
+        "headerBlur": 12,
+        "cardOpacity": 0.87,
+        "headerOpacity": 0.97,
+        "shadow": 0.15
+      },
+      "backgroundMotion": "zoom",
+      "iconMotion": {
+        "home": "bounce",
+        "network": "pulse",
+        "tools": "tilt",
+        "profile": "bounce"
+      }
+    }
+  },
+  "preview": {
+    "cover": "preview/cover.webp",
+    "home": "preview/home.webp",
+    "network": "preview/network.webp",
+    "tools": "preview/tools.webp",
+    "profile": "preview/profile.webp",
+    "login": "preview/login.webp",
+    "detail": "preview/detail.webp"
+  }
+}

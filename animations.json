@@ -1,0 +1,88 @@
+{
+  "animations": [
+    {
+      "target": "home.speedCard",
+      "trigger": "enter",
+      "effect": "pulse",
+      "duration": 400
+    },
+    {
+      "target": "home.speedCard",
+      "trigger": "modeChange",
+      "effect": "glow",
+      "duration": 620
+    },
+    {
+      "target": "home.speedCard",
+      "trigger": "speedStart",
+      "effect": "bounce",
+      "duration": 420
+    },
+    {
+      "target": "home.speedCard",
+      "trigger": "speedStop",
+      "effect": "pulse",
+      "duration": 340
+    },
+    {
+      "target": "home.speedCard",
+      "trigger": "speedChange",
+      "effect": "glow",
+      "duration": 390
+    },
+    {
+      "target": "home.primaryButton",
+      "trigger": "press",
+      "effect": "pulse",
+      "duration": 220
+    },
+    {
+      "target": "profile.card",
+      "trigger": "enter",
+      "effect": "pulse",
+      "duration": 360
+    },
+    {
+      "target": "profile.card",
+      "trigger": "modeChange",
+      "effect": "glow",
+      "duration": 500
+    },
+    {
+      "target": "tools.card",
+      "trigger": "enter",
+      "effect": "pulse",
+      "duration": 360
+    },
+    {
+      "target": "tools.card",
+      "trigger": "modeChange",
+      "effect": "glow",
+      "duration": 500
+    },
+    {
+      "target": "navigation.home",
+      "trigger": "selected",
+      "effect": "bounce",
+      "duration": 420
+    },
+    {
+      "target": "navigation.network",
+      "trigger": "selected",
+      "effect": "pulse",
+      "duration": 420
+    },
+    {
+      "target": "navigation.tools",
+      "trigger": "selected",
+      "effect": "tilt",
+      "duration": 420
+    },
+    {
+      "target": "navigation.profile",
+      "trigger": "selected",
+      "effect": "bounce",
+      "duration": 420
+    }
+  ]
+}

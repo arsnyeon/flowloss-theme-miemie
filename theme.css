@@ -1,0 +1,5 @@
+.light .fl-theme-card { border-radius: 8px; border-color: #EBC8A5; box-shadow: 0 4px 18px #961F2314; }
+.dark .fl-theme-card { border-radius: 8px; border-color: #733542; box-shadow: 0 4px 18px #14060D35; }
+.fl-theme-header { backdrop-filter: blur(12px); }
+.light .fl-theme-primary-button { background: linear-gradient(135deg, #D32529, #A4102C); border-color: #AC1822; border-radius: 16px; box-shadow: 0 4px 12px #A71A2130; }
+.dark .fl-theme-primary-button { background: linear-gradient(135deg, #FFE29B, #FFAD55); border-color: #F7B459; border-radius: 16px; box-shadow: 0 3px 14px #F5933428; }
