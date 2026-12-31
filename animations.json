@@ -10,7 +10,7 @@
       "target": "home.speedCard",
       "trigger": "modeChange",
       "effect": "glow",
-      "duration": 620
+      "duration": 680
     },
     {
       "target": "home.speedCard",
@@ -28,13 +28,13 @@
       "target": "home.speedCard",
       "trigger": "speedChange",
       "effect": "glow",
-      "duration": 390
+      "duration": 540
     },
     {
       "target": "home.primaryButton",
       "trigger": "press",
       "effect": "pulse",
-      "duration": 220
+      "duration": 190
     },
     {
       "target": "profile.card",
@@ -46,7 +46,7 @@
       "target": "profile.card",
       "trigger": "modeChange",
       "effect": "glow",
-      "duration": 500
+      "duration": 680
     },
     {
       "target": "tools.card",
@@ -58,19 +58,19 @@
       "target": "tools.card",
       "trigger": "modeChange",
       "effect": "glow",
-      "duration": 500
+      "duration": 680
     },
     {
       "target": "navigation.home",
       "trigger": "selected",
       "effect": "bounce",
-      "duration": 420
+      "duration": 460
     },
     {
       "target": "navigation.network",
       "trigger": "selected",
       "effect": "pulse",
-      "duration": 420
+      "duration": 360
     },
     {
       "target": "navigation.tools",
@@ -81,8 +81,8 @@
     {
       "target": "navigation.profile",
       "trigger": "selected",
-      "effect": "bounce",
-      "duration": 420
+      "effect": "tilt",
+      "duration": 480
     }
   ]
 }

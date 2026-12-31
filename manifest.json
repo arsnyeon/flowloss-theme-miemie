@@ -3,33 +3,33 @@
   "id": "cn.flowloss.miemie-2027",
   "github": "arsnyeon/flowloss-theme-miemie",
   "name": "咩咩迎春",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "FlowLoss官方",
-  "description": "丁未羊年，抱一只小羊回家过年。日间桃笺朱砂，夜间绛红鎏金，点一点让小羊跳起来。",
+  "description": "灯火迎春，喜上羊梢。日间是暖白桃笺与朱砂，入夜换上梅紫和琥珀金。花瓣掠过屏边，点亮四枚新春小图标。",
   "palettes": {
     "light": {
-      "background": "#FFF1DC",
-      "surface": "#FFFAF0",
-      "raised": "#FFFDF6",
-      "input": "#FBE4CE",
-      "text": "#491525",
-      "textSecondary": "#754038",
-      "textMuted": "#96604A",
-      "border": "#EAC1A3",
-      "accent": "#AF182A",
-      "onAccent": "#FFFFF4"
+      "background": "#FFF3E7",
+      "surface": "#FFFBF6",
+      "raised": "#FFFFFC",
+      "input": "#FBE9D9",
+      "text": "#431C29",
+      "textSecondary": "#714040",
+      "textMuted": "#915852",
+      "border": "#EBCBB4",
+      "accent": "#B31D30",
+      "onAccent": "#FFFBF4"
     },
     "dark": {
-      "background": "#240F1A",
-      "surface": "#381723",
-      "raised": "#46202B",
-      "input": "#512533",
-      "text": "#FFF2D9",
-      "textSecondary": "#F0C3A6",
-      "textMuted": "#D99789",
-      "border": "#82404A",
-      "accent": "#FFBD67",
-      "onAccent": "#421320"
+      "background": "#211326",
+      "surface": "#321E34",
+      "raised": "#40243B",
+      "input": "#482B41",
+      "text": "#FFF4E4",
+      "textSecondary": "#EBCFCA",
+      "textMuted": "#D3A7AC",
+      "border": "#784559",
+      "accent": "#FFC56E",
+      "onAccent": "#371425"
     }
   },
   "wallpapers": {
@@ -50,42 +50,42 @@
           "veil": 0.35,
           "blur": 0,
           "position": "center",
-          "tint": "#FFF1DC"
+          "tint": "#FFF3E7"
         },
         "network": {
           "src": "backgrounds/light-mirrored.webp",
           "veil": 0.41,
           "blur": 0,
           "position": "top",
-          "tint": "#FFF1DC"
+          "tint": "#FFF3E7"
         },
         "tools": {
           "src": "backgrounds/light.webp",
-          "veil": 0.45,
+          "veil": 0.39,
           "blur": 0,
           "position": "bottom",
-          "tint": "#FFF1DC"
+          "tint": "#FFF3E7"
         },
         "profile": {
           "src": "backgrounds/light-mirrored.webp",
           "veil": 0.37,
           "blur": 0,
           "position": "center",
-          "tint": "#FFF1DC"
+          "tint": "#FFF3E7"
         },
         "login": {
           "src": "backgrounds/light-mirrored.webp",
-          "veil": 0.35,
+          "veil": 0.36,
           "blur": 0,
           "position": "right",
-          "tint": "#FFF1DC"
+          "tint": "#FFF3E7"
         },
         "detail": {
           "src": "backgrounds/light.webp",
-          "veil": 0.52,
+          "veil": 0.5,
           "blur": 0,
           "position": "top",
-          "tint": "#FFF1DC"
+          "tint": "#FFF3E7"
         }
       },
       "icons": {
@@ -103,93 +103,93 @@
         "panel": "decorations/panel.webp",
         "button": "decorations/button.webp",
         "dock": "decorations/dock.webp",
-        "card": "decorations/panel.webp"
+        "card": "decorations/card.webp"
       },
       "colors": {
-        "header": "#AD162A",
+        "header": "#A61730",
         "headerText": "#FFF6DB",
-        "dock": "#FFF6DD",
-        "selected": "#B6172A",
-        "unselected": "#764039",
-        "download": "#007259",
-        "upload": "#B91A2F",
-        "latency": "#94500B",
-        "speed": "#97132A",
-        "unit": "#834334",
-        "gold": "#995309",
-        "silver": "#716272",
-        "bronze": "#9F492A",
-        "rankFooter": "#FDEAD3",
-        "switchOff": "#C08C75",
-        "switchThumb": "#FFFBF0",
-        "pressed": "#8A1026",
-        "panel": "#FFF8E9",
-        "modal": "#FFFAF2",
-        "button": "#B5192A",
-        "buttonText": "#FFFFF1",
-        "card": "#FFFAF0"
+        "dock": "#FFF8EA",
+        "selected": "#B51B32",
+        "unselected": "#734140",
+        "download": "#006F65",
+        "upload": "#B51D38",
+        "latency": "#86500D",
+        "speed": "#96172E",
+        "unit": "#72403F",
+        "gold": "#905102",
+        "silver": "#625E79",
+        "bronze": "#984635",
+        "rankFooter": "#FDEBDD",
+        "switchOff": "#B88079",
+        "switchThumb": "#FFFCF2",
+        "pressed": "#8F1228",
+        "panel": "#FFF9F0",
+        "modal": "#FFFFFA",
+        "button": "#B31D30",
+        "buttonText": "#FFFBF4",
+        "card": "#FFFBF6"
       },
       "metrics": {
         "cardRadius": 8,
-        "buttonRadius": 16,
-        "inputRadius": 10,
-        "modalRadius": 20,
-        "headerBlur": 12,
-        "cardOpacity": 0.87,
-        "headerOpacity": 0.97,
-        "shadow": 0.07
+        "buttonRadius": 18,
+        "inputRadius": 12,
+        "modalRadius": 18,
+        "headerBlur": 14,
+        "cardOpacity": 0.93,
+        "headerOpacity": 0.98,
+        "shadow": 0.055
       },
       "backgroundMotion": "drift",
       "iconMotion": {
         "home": "bounce",
         "network": "pulse",
         "tools": "tilt",
-        "profile": "bounce"
+        "profile": "tilt"
       }
     },
     "dark": {
       "pages": {
         "home": {
           "src": "backgrounds/dark.webp",
-          "veil": 0.37,
+          "veil": 0.38,
           "blur": 0,
           "position": "center",
-          "tint": "#240F1A"
+          "tint": "#211326"
         },
         "network": {
           "src": "backgrounds/dark-mirrored.webp",
-          "veil": 0.43,
+          "veil": 0.44,
           "blur": 0,
           "position": "top",
-          "tint": "#240F1A"
+          "tint": "#211326"
         },
         "tools": {
           "src": "backgrounds/dark.webp",
-          "veil": 0.47,
+          "veil": 0.42,
           "blur": 0,
           "position": "bottom",
-          "tint": "#240F1A"
+          "tint": "#211326"
         },
         "profile": {
           "src": "backgrounds/dark-mirrored.webp",
-          "veil": 0.39,
+          "veil": 0.4,
           "blur": 0,
           "position": "center",
-          "tint": "#240F1A"
+          "tint": "#211326"
         },
         "login": {
           "src": "backgrounds/dark-mirrored.webp",
-          "veil": 0.37,
+          "veil": 0.39,
           "blur": 0,
           "position": "right",
-          "tint": "#240F1A"
+          "tint": "#211326"
         },
         "detail": {
           "src": "backgrounds/dark.webp",
-          "veil": 0.54,
+          "veil": 0.53,
           "blur": 0,
           "position": "top",
-          "tint": "#240F1A"
+          "tint": "#211326"
         }
       },
       "icons": {
@@ -207,48 +207,48 @@
         "panel": "decorations/panel.webp",
         "button": "decorations/button.webp",
         "dock": "decorations/dock.webp",
-        "card": "decorations/panel.webp"
+        "card": "decorations/card.webp"
       },
       "colors": {
-        "header": "#591427",
-        "headerText": "#FFE7B7",
-        "dock": "#441928",
-        "selected": "#FFBA5E",
-        "unselected": "#F3C5A1",
-        "download": "#76E1BF",
-        "upload": "#FF9282",
-        "latency": "#FFD073",
-        "speed": "#FFE2A2",
-        "unit": "#DAA992",
-        "gold": "#FFD466",
-        "silver": "#D0CFDE",
-        "bronze": "#F1A489",
-        "rankFooter": "#4D2330",
-        "switchOff": "#915767",
-        "switchThumb": "#FFF1D8",
-        "pressed": "#EE9658",
-        "panel": "#391523",
-        "modal": "#421B29",
-        "button": "#FFC573",
-        "buttonText": "#421020",
-        "card": "#391924"
+        "header": "#521631",
+        "headerText": "#FFF0CA",
+        "dock": "#382035",
+        "selected": "#FFC875",
+        "unselected": "#F1C8BC",
+        "download": "#71E6CB",
+        "upload": "#FF9892",
+        "latency": "#FFCE7C",
+        "speed": "#FFE4AB",
+        "unit": "#E4C6C5",
+        "gold": "#FFCE71",
+        "silver": "#DBDEFF",
+        "bronze": "#FFA889",
+        "rankFooter": "#41243C",
+        "switchOff": "#89627B",
+        "switchThumb": "#FFF3DC",
+        "pressed": "#EDA055",
+        "panel": "#351C35",
+        "modal": "#40243B",
+        "button": "#FFC46B",
+        "buttonText": "#391226",
+        "card": "#321E34"
       },
       "metrics": {
         "cardRadius": 8,
-        "buttonRadius": 16,
-        "inputRadius": 10,
-        "modalRadius": 20,
-        "headerBlur": 12,
-        "cardOpacity": 0.87,
-        "headerOpacity": 0.97,
-        "shadow": 0.15
+        "buttonRadius": 18,
+        "inputRadius": 12,
+        "modalRadius": 18,
+        "headerBlur": 14,
+        "cardOpacity": 0.93,
+        "headerOpacity": 0.98,
+        "shadow": 0.12
       },
       "backgroundMotion": "zoom",
       "iconMotion": {
         "home": "bounce",
         "network": "pulse",
         "tools": "tilt",
-        "profile": "bounce"
+        "profile": "tilt"
       }
     }
   },
